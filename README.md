@@ -2,6 +2,10 @@
 
 Project selected numeric customer features onto two principal components for exploration.
 
+## Live Streamlit app
+
+[Open PCA Customer Map](https://pca-customer-map-2xsacwnrqfuvowt9tz8bep.streamlit.app/)
+
 ## Overview
 
 PCA compresses scaled numeric features into axes that retain as much variance as possible, making a two-dimensional exploratory view possible.
